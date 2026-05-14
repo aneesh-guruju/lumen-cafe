@@ -1,0 +1,129 @@
+body {
+  background-color: #222321;
+}
+
+.signup {
+  background-color: #ffff;
+}
+
+.carousel-img {
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.logo-img {
+  width: 240px;
+  height: auto;
+  border-radius: 50%;
+}
+
+.txt {
+  color: #adb8ba;
+  padding: 10px;
+}
+
+.abt {
+  color: #d9d9d9;
+}
+
+.footerimg {
+  width: 50px;
+  height: auto;
+  border-radius: 25%;
+}
+
+.formalitylol {
+  padding: 20px;
+  color: #adb8ba;
+}
+
+.contact-section {
+  background-color: #111111;
+  color: white;
+}
+
+.contact-heading {
+  font-size: 3rem;
+}
+
+.contact-subtext {
+  color: #b0b0b0;
+}
+
+.contact-form {
+  background-color: #1a1a1a;
+}
+
+.contact-info {
+  background-color: #1a1a1a;
+}
+
+.form-control {
+  background-color: #2a2a2a;
+  border: none;
+  color: white;
+  padding: 14px;
+}
+
+.form-control::placeholder {
+  color: #999999;
+}
+
+.form-control:focus {
+  background-color: #2a2a2a;
+  color: white;
+  box-shadow: none;
+  border: 1px solid #c8a97e;
+}
+
+.submit-btn {
+  background-color: #c8a97e;
+  color: black;
+  padding: 12px;
+  font-weight: 600;
+  border: none;
+}
+
+.submit-btn:hover {
+  background-color: #d8b98f;
+}
+
+.reservation-section {
+  background-color: #111111;
+  color: white;
+}
+
+.reservation-heading {
+  font-size: 3rem;
+}
+
+.reservation-subtext {
+  color: #b0b0b0;
+}
+
+.reservation-form {
+  background-color: #1a1a1a;
+}
+
+.reservation-info {
+  background-color: #1a1a1a;
+}
+
+.form-control {
+  background-color: #2a2a2a;
+  border: none;
+  color: white;
+  padding: 14px;
+}
+
+.form-control::placeholder {
+  color: #999999;
+}
+
+.form-control:focus {
+  background-color: #2a2a2a;
+  color: white;
+  box-shadow: none;
+  border: 1px solid #c8a97e;
+}

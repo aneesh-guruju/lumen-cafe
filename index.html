@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Lumen Cafe</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold" href="index.html">Lumen Café</a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="reservation.html">Reservation</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <div class="d-flex gap-2">
+              <a href="login.html" class="btn btn-outline-light">Login</a>
+
+              <a href="signup.html" class="btn signup">Sign Up</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Carousel -->
+    <div
+      id="myCarousel"
+      class="carousel slide mb-6 pointer-event"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="0"
+          class="active"
+          aria-label="Slide 1"
+          aria-current="true"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+          class=""
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+          class=""
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="assets/interior.png"
+            class="d-block w-100 carousel-img"
+            alt="Lumen Café"
+          />
+          <div class="container">
+            <div class="carousel-caption text-start">
+              <h1>Ambient interior</h1>
+              <p class="opacity-75">Low light, yet warm and cozy interior.</p>
+              <p>
+                <a class="btn btn-lg signup" href="signup.html"
+                  >Sign up today</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="assets/coffee.png"
+            class="d-block w-100 carousel-img"
+            alt="Lumen Café"
+          />
+          <div class="container">
+            <div class="carousel-caption">
+              <h1>Delicious coffee</h1>
+              <p>One of the best coffee places in the city.</p>
+              <p>
+                <a class="btn btn-lg signup" href="reservation.html"
+                  >Reserve your table now</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="assets/collage.png"
+            class="d-block w-100 carousel-img"
+            alt="Lumen Café"
+          />
+          <div class="container">
+            <div class="carousel-caption text-end">
+              <h1>And many more which cannot be put into words.</h1>
+              <p>
+                There's only one way to find out what they are, visit our place
+                now! Contact us for more info.
+              </p>
+              <p>
+                <a class="btn btn-lg signup" href="contact.html">Contact us</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#myCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#myCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- Hero -->
+    <div class="px-4 py-5 my-5 text-center">
+      <img
+        class="logo-img d-block mx-auto mb-4"
+        src="assets/logo.png"
+        alt="Lumen Café Logo"
+      />
+      <h1 class="display-5 fw-bold abt">About us</h1>
+      <div class="col-lg-6 mx-auto">
+        <p class="lead mb-4 txt">
+          So obviously this isn't a real cafe, but looking at this website I'm
+          thinking I can launch a cafe instead of a website at this point haha!
+        </p>
+        <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+          <button type="button" class="btn signup btn-lg px-4 gap-3">
+            <a class="btn btn-lg" href="reservation.html">Reserve a table</a>
+          </button>
+          <button type="button" class="btn btn-outline-secondary btn-lg px-4">
+            <a class="btn btn-lg txt" href="signup.html">Signup/Login</a>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="container col-xxl-8 px-4 py-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img
+            src="assets/menu.png"
+            class="d-block mx-lg-auto img-fluid"
+            alt="Bootstrap Themes"
+            width="700"
+            height="500"
+            loading="lazy"
+          />
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold abt lh-1 mb-3">Our Menu</h1>
+          <p class="lead txt">
+            Over here you can see our Menu and all the food we offer, getting
+            cravings? Reserve your table now by clicking the button below.
+          </p>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <button type="button" class="btn signup btn-lg px-4 me-md-2">
+              <a class="btn btn-lg" href="reservation.html"
+                >Reserve your table</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- footer -->
+    <div class="container">
+      <footer
+        class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top"
+      >
+        <div class="col-md-4 d-flex align-items-center">
+          <a
+            href="/"
+            class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+            aria-label="Bootstrap"
+          >
+            <img src="assets/logo.png" alt="" class="footerimg" />
+          </a>
+          <span class="mb-3 mb-md-0 text-white">© 2026 Lumen Cafe,</span>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

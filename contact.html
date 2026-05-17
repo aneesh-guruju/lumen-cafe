@@ -48,10 +48,26 @@
               </li>
             </ul>
 
-            <div class="d-flex gap-2">
-              <a href="login.html" class="btn btn-outline-light">Login</a>
+            <div class="d-flex gap-2" id="authButtons">
+              <a
+                href="login.html"
+                class="btn btn-outline-light guest-only"
+                id="loginBtn"
+              >
+                Login
+              </a>
 
-              <a href="signup.html" class="btn signup">Sign Up</a>
+              <a
+                href="signup.html"
+                class="btn signup guest-only"
+                id="signupBtn"
+              >
+                Sign Up
+              </a>
+
+              <button class="btn btn-danger d-none user-only" id="logoutBtn">
+                Logout
+              </button>
             </div>
           </div>
         </div>
@@ -127,7 +143,7 @@
 
               <hr />
 
-              <p><strong>Phone:</strong> +91 98765 43210</p>
+              <p><strong>Phone:</strong> +91 70937 56396</p>
 
               <p><strong>Email:</strong> hello@lumencafe.com</p>
 
@@ -162,7 +178,7 @@
         </div>
       </footer>
     </div>
-
+    <script type="module" src="js/ui-auth.js"></script>
     <script type="module">
       import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 

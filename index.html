@@ -44,10 +44,26 @@
               </li>
             </ul>
 
-            <div class="d-flex gap-2">
-              <a href="login.html" class="btn btn-outline-light">Login</a>
+            <div class="d-flex gap-2" id="authButtons">
+              <a
+                href="login.html"
+                class="btn btn-outline-light guest-only"
+                id="loginBtn"
+              >
+                Login
+              </a>
 
-              <a href="signup.html" class="btn signup">Sign Up</a>
+              <a
+                href="signup.html"
+                class="btn signup guest-only"
+                id="signupBtn"
+              >
+                Sign Up
+              </a>
+
+              <button class="btn btn-danger d-none user-only" id="logoutBtn">
+                Logout
+              </button>
             </div>
           </div>
         </div>
@@ -95,7 +111,7 @@
               <h1>Ambient interior</h1>
               <p class="opacity-75">Low light, yet warm and cozy interior.</p>
               <p>
-                <a class="btn btn-lg signup" href="signup.html"
+                <a class="btn btn-lg signup guest-only" href="signup.html"
                   >Sign up today</a
                 >
               </p>
@@ -176,7 +192,10 @@
           <button type="button" class="btn signup btn-lg px-4 gap-3">
             <a class="btn btn-lg" href="reservation.html">Reserve a table</a>
           </button>
-          <button type="button" class="btn btn-outline-secondary btn-lg px-4">
+          <button
+            type="button"
+            class="btn btn-outline-secondary btn-lg px-4 guest-only"
+          >
             <a class="btn btn-lg txt" href="signup.html">Signup/Login</a>
           </button>
         </div>
@@ -227,7 +246,7 @@
         </div>
       </footer>
     </div>
-
+    <script type="module" src="js/ui-auth.js"></script>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
